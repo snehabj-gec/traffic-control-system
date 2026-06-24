@@ -7,7 +7,7 @@
 - Red ,yellow, green signal control
 - state-based traffic control
   ## files
-  -traffic.slx
+  -newtraffic.slx
   ## future improvements
   -pedestrian crossing roads
   - emergency vehicle priority
